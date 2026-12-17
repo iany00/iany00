@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Ionut Airinei — Senior Full-Stack Engineer, Laravel &amp; Vue">
+  <style>.cursor { fill: #FF6B5E; animation: blink 1s steps(1, end) infinite; } @keyframes blink { 0%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }</style>
+  <defs><clipPath id="clip"><rect width="840" height="208" rx="10"/></clipPath></defs>
+  <g clip-path="url(#clip)"><rect width="840" height="208" fill="#161B22"/><rect width="840" height="4" fill="#FF2D20"/></g>
+  <rect x="0.5" y="0.5" width="839" height="207" rx="10" fill="none" stroke="#30363D"/>
+  <text x="28" y="42" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FF6B5E">ionut@iany00 ~ $ php artisan about</text>
+  <rect x="306" y="30" width="8" height="14" rx="1" class="cursor"/>
+  <text x="28" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#E6EDF3">Senior Full-Stack Engineer</text>
+  <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#94A3B8">15 years of PHP in production: US real-estate platforms, B2B travel</text>
+  <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#94A3B8">tech, and my own SaaS with AI features shipped to real users.</text>
+  <rect x="28" y="152" width="182" height="28" rx="6" fill="#1F1215" stroke="#5C1F1A"/>
+  <text x="119.0" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F1E4E2">15+ yrs PHP · 11 Laravel</text>
+  <rect x="218" y="152" width="103" height="28" rx="6" fill="#1F1215" stroke="#5C1F1A"/>
+  <text x="269.5" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F1E4E2">Iași · UTC+2</text>
+  <rect x="329" y="152" width="149" height="28" rx="6" fill="#1F1215" stroke="#5C1F1A"/>
+  <text x="403.5" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F1E4E2">Remote · FTE or B2B</text>
+  <rect x="490" y="24" width="326" height="160" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <rect x="490" y="36" width="3" height="136" rx="1.5" fill="#FF2D20"/>
+    <text x="512" y="58" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF6B5E">back</text>
+    <text x="562" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Laravel · PHP 8 · Redis · Horizon</text>
+    <text x="512" y="86" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF6B5E">data</text>
+    <text x="562" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">PostgreSQL · MySQL · Elasticsearch</text>
+    <text x="512" y="114" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF6B5E">front</text>
+    <text x="562" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Vue · TypeScript · Next.js</text>
+    <text x="512" y="142" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF6B5E">ops</text>
+    <text x="562" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Docker · GitHub Actions · AWS</text>
+    <text x="512" y="170" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF6B5E">ai</text>
+    <text x="562" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Claude API · Claude Code · MCP</text>
+</svg>
