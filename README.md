@@ -37,7 +37,7 @@
 | :--- | :--- |
 | **Now** | **Senior Full-Stack Engineer** (contract) · US real-estate platform (*Aug 2021 – present*) · team lead for 4 developers (*Oct 2024 – Aug 2025*), then back to hands-on by choice |
 | **Before** | **WebBeds**, B2B travel tech (*2014 – 2021*): booking and hotel-mapping APIs, monolith → Laravel migration · **Shareforce** (*2011 – 2014*): Zend, Symfony, Drupal |
-| **AI in practice** | Claude Code daily in production (TDD first, separate review pass) · Anthropic certifications: `Claude Code in Action`, `Introduction to MCP` |
+| **AI in practice** | Claude Code daily in production (TDD first, separate review pass) · Anthropic certifications: `Claude Code in Action`, `Introduction to MCP`, `Artificial Intelligence (AI) professional training program, 2nd edition — F-DANKE project (SMIS 332386)` |
 | **Education & Languages** | Faculty of Computer Science, `UAIC Iași` · Romanian (native) · English (professional) |
 
 ---
